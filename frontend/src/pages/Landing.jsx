@@ -21,7 +21,7 @@ import { NavLink } from 'react-router';
         <div className="flex items-center justify-between mb-8 md:mb-12">
           <div className="flex items-center gap-2">
             <h1 className="text-sm md:text-base font-bold text-slate-900 tracking-tight">
-              <NavLink   >AI Resume Builder & Analyzer</NavLink>
+              <NavLink  >AI Resume Builder & Analyzer</NavLink>
             </h1>
           </div>
 

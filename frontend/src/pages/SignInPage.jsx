@@ -1,9 +1,13 @@
 import React, { useState } from 'react';
 import {  Eye, EyeOff } from 'lucide-react';
+import DashboardPage from './Dashboard';
+import {useNavigate} from 'react-router-dom'
+
 
 const SignInPage=()=> {
   const [showPassword, setShowPassword] = useState(false);
   const [formData, setFormData] = useState({ email: '', password: '' });
+  const navigate = useNavigate() ;
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -11,12 +15,14 @@ const SignInPage=()=> {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    navigate('/profile')
+    
     // Handle sign-in logic here
   };
 
   return (
     <div className="min-h-screen bg-[#F0F2F9] flex items-center justify-center p-4 font-sans">
-      {/* Container Card */}
+      {/* Container Card */} 
       <div className="w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row min-h-145 border border-slate-200/60">
         
         {/* Left Side (Dark Hero Panel) */}
